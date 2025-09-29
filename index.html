@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Gerador Pix - JalisonBR</title>
+        <link rel="icon" type="image/webp" href="https://jalisonbr.pages.dev/img-webp/aguia-removebg.webp" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="estilo.css" />
+
+    </head>
+    <body>
+        <div class="container">
+            <div id="form-container">
+                <label for="nomeInput">Nome:</label>
+                <input type="text" id="nomeInput" placeholder="Digite o nome" value="" />
+                <label for="chaveInput" id="labelChavePix">Chave Pix:</label>
+                <input type="text" id="chaveInput" placeholder="Digite a chave Pix" value="" />
+                <label for="imgInput">Imagem do QR Code (PNG/JPG)</label>
+                <input type="file" id="imgInput" accept="image/png, image/jpeg" />
+                <button id="resetBtn" type="button" class="btn btn-reset">Resetar</button>
+                <button id="printBtn" type="button" class="btn btn-print">Imprimir</button>
+            </div>
+            <div class="card">
+                <div id="qr-container">
+                    <img id="qr-image" src="" alt="QR Code Pix" width="100%" height="100%" style="display: none;" />
+                    <div id="qr-alt-text">QR Code Pix</div>
+                </div>
+                <div class="info">
+                    <h2 id="nome">Nome</h2>
+                    <div class="pix-line" id="pix-line">
+                        <span><strong>Chave Pix:</strong></span>
+                        <span><strong id="chave-pix"> </strong></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer class="footer">
+            Criado por <a href="https://github.com/jalisonsousa" target="_blank" rel="noopener">JalisonBR</a>
+        </footer>
+        
+        <script src="script.js"></script>
+    </body>
+</html>
